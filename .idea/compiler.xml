@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="common" />
+        <module name="trade-matcher (6)" />
+        <module name="trade-matcher (5)" />
+        <module name="trade-matcher (3)" />
+        <module name="trade-matcher (2)" />
+        <module name="trade-matcher (1)" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="benchmarks" target="1.5" />
+      <module name="trade-matcher (4)" target="1.5" />
+      <module name="trade-matcher (7)" target="1.5" />
+    </bytecodeTargetLevel>
+  </component>
+</project>
